@@ -16,9 +16,6 @@ private:
 public:
     Queue();
     ~Queue();
-    Queue(const Queue&) = delete;
-    Queue& operator=(const Queue&) = delete;
-
     bool isEmptyQ() const;
     void push(const std::string &a);
     std::string pop();

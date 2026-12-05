@@ -12,8 +12,6 @@ struct Node
 class HashTable
 {
     public:
-    HashTable(const HashTable&) = delete;
-    HashTable& operator=(const HashTable&) = delete;
     HashTable(size_t start_Capacity = 20);
     ~HashTable();
     void add(const std::string& key, const std::string& value);

@@ -14,10 +14,6 @@ private:
 public:
     Stack();
     ~Stack();
-
-    Stack(const Stack&) = delete;
-    Stack& operator=(const Stack&) = delete;
-
     bool isEmptyStack() const;
     void push(const std::string &a);
     std::string pop();

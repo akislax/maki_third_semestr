@@ -3,7 +3,7 @@
 
 HashTable::HashTable(size_t start_Capacity)
 {
-    if (start_Capacity == 0)
+    if (start_Capacity < 20)
     {
         capacity = 20;
     }

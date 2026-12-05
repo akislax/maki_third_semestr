@@ -11,8 +11,6 @@ struct NodeSet
 class Set
 {
     public:
-    Set(const Set&) = delete;
-    Set& operator=(const Set&) = delete;
     Set(size_t start_Capacity = 20);
     ~Set();
     void add(const std::string& value);
